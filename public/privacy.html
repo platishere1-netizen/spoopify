@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ro Board — Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Ro Board desktop application and its board sync service.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0f1115;
+    color: #e6edf3;
+    font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { width: min(92vw, 760px); margin: 0 auto; padding: 48px 0 80px; }
+  a { color: #6cb6ff; }
+  h1 { margin: 0 0 6px; font-size: 30px; letter-spacing: -0.01em; }
+  .sub { margin: 0 0 36px; color: #9aa4b2; font-size: 14px; }
+  h2 { margin: 34px 0 10px; font-size: 18px; }
+  p, li { color: #c9d1d9; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 9px 12px; border: 1px solid #21262d; vertical-align: top; }
+  th { background: #151b23; color: #e6edf3; font-weight: 600; }
+  code { background: #151b23; border: 1px solid #21262d; border-radius: 5px; padding: 1px 5px; font-size: 14px; }
+  .note { margin: 18px 0; padding: 14px 16px; border-left: 3px solid #d29922; background: #1a1a12; color: #d8cfae; border-radius: 0 6px 6px 0; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #21262d; color: #8b949e; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Privacy Policy</h1>
+  <p class="sub">Ro Board desktop application · Last updated 22 November 2026</p>
+
+  <p>This policy explains what the <strong>Ro Board</strong> desktop application ("the app") does with
+  information. Ro Board is published by <strong>Trello Viewer</strong> ("we", "us"). It covers the app
+  and the board sync service it talks to at <code>rojotoolss.lol</code>.</p>
+
+  <h2>1. What stays on your device</h2>
+  <p>Boards you create are saved as JSON files in the app's own per-user application data folder on your
+  computer. These files are not uploaded anywhere unless you explicitly use Share, Join or sync. We have
+  no access to them, and they are removed when you delete a board or uninstall the app.</p>
+
+  <h2>2. What is sent to our server</h2>
+  <p>Data leaves your device only when you use the sharing or joining features. When that happens:</p>
+  <table>
+    <tr><th>Data</th><th>When</th><th>Why</th></tr>
+    <tr>
+      <td>Board identifier, board name, lanes and cards (card titles, notes, priority, tags)</td>
+      <td>When you press Share, or when a board you own is synced</td>
+      <td>So a board can be retrieved by the person you give the code to</td>
+    </tr>
+    <tr>
+      <td>The share code you enter</td>
+      <td>When you press Join</td>
+      <td>To look up the matching board</td>
+    </tr>
+    <tr>
+      <td>Your IP address</td>
+      <td>Automatically with any network request</td>
+      <td>Technical requirement of HTTP; used for abuse and rate limiting only</td>
+    </tr>
+  </table>
+  <p>We do <strong>not</strong> collect your name, email address, telephone number, contacts, photos,
+  precise location, advertising identifiers, or any device identifier. The app has no account system and
+  no sign-in.</p>
+
+  <h2>3. What the app does not do</h2>
+  <ul>
+    <li>No analytics, telemetry, crash reporting SDKs, or advertising.</li>
+    <li>No third-party trackers. The only host the app contacts is <code>rojotoolss.lol</code>.</li>
+    <li>No access to your documents, downloads, or other files outside its own data folder.</li>
+    <li>No microphone, camera, location or clipboard reading. The app can only <em>write</em> a share
+        code to the clipboard when you press Share.</li>
+  </ul>
+
+  <h2>4. Why we process this data</h2>
+  <p>To provide the sharing feature you asked for: storing a board so it can be retrieved with its code,
+  and returning a board when you enter a code. Where GDPR or UK GDPR applies, the legal basis is
+  performance of a contract and our legitimate interest in operating the feature securely.</p>
+
+  <h2>5. How long we keep it</h2>
+  <p>Shared boards remain on the server until they are overwritten by a later share of the same board, or
+  removed by us. Our server necessarily receives your IP address with each request; IP addresses are held
+  only briefly in connection logs and in short-lived rate-limiting state, except that unsuccessful attempts
+  to sign in to the site administration area are logged with their IP address and kept for security review.</p>
+
+  <div class="note">
+    Anyone who has a share code can retrieve that board. Please do not put passwords, payment details or
+    other secrets on a board you share.
+  </div>
+
+  <h2>6. Sharing with third parties</h2>
+  <p>We do not sell, rent or trade your information. Board data is not shared with third parties for their
+  own purposes. If you contact us through the contact form on our website, your message is delivered
+  through Discord, which acts as our service provider for that purpose.</p>
+
+  <h2>7. Security</h2>
+  <p>Data is transmitted over HTTPS. We take reasonable measures to protect stored data, but no method of
+  transmission or storage is completely secure.</p>
+
+  <h2>8. Children</h2>
+  <p>Ro Board is not directed at children under 13. We do not knowingly collect information from children.
+  If you believe a child has provided information, contact us and we will remove it.</p>
+
+  <h2>9. Your rights</h2>
+  <p>Depending on where you live, you may have the right to access, correct, delete, restrict or object to
+  our processing of your data, and to data portability. To make a request, contact us using the details
+  below. You also have the right to complain to your local data protection authority.</p>
+
+  <h2>10. Purchases through the Microsoft Store</h2>
+  <p>If you install Ro Board from the Microsoft Store, Microsoft processes information related to the
+  download, installation and any payment under its own privacy statement. We do not receive your payment
+  details.</p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>If we change how the app handles data, we will update this page and revise the date at the top.
+  Material changes will be described in the app's release notes.</p>
+
+  <h2>12. Contact</h2>
+  <p>Questions about this policy or your data: use the contact form at
+  <a href="https://rojotoolss.lol/#contact">https://rojotoolss.lol/#contact</a>.</p>
+
+  <footer>
+    Ro Board is published by Trello Viewer. This policy applies to the Ro Board desktop application and
+    the board sync service at rojotoolss.lol.
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heist</title>
+<meta name="description" content="Heist is a game studio that creates, launches and grows original Roblox games.">
+<meta name="theme-color" content="#6366f1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Heist">
+<meta property="og:title" content="Heist | Original Roblox games">
+<meta property="og:description" content="Built by players, for players. Explore our games and join the crew.">
+<meta property="og:url" content="https://rojotoolss.lol/">
+<meta property="og:image" content="https://rojotoolss.lol/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Heist | Original Roblox games">
+<meta name="twitter:description" content="Built by players, for players. Explore our games and join the crew.">
+<meta name="twitter:image" content="https://rojotoolss.lol/assets/og.png">
+<link rel="apple-touch-icon" href="/assets/favicon.png">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=11">
+</head>
+<body class="loading">
+<div id="prog"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-users" viewBox="0 0 24 24"><path fill="currentColor" d="M16 11a3 3 0 1 0-3-3 3 3 0 0 0 3 3zM8 11a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 1.9 2 3.4V19h6v-2.5c0-2.3-4.700-3.500-7-3.500z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-2 14.500v-9l7 4.500z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M13 2 4 14h6l-1 8 9-12h-6z"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c3.500 2 6 5.500 6 10l-2 3H8l-2-3c0-4.500 2.500-8 6-10zm0 5a2 2 0 1 0 2 2 2 2 0 0 0-2-2zM7 17l-2 5 4-2zm10 0 2 5-4-2z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path fill="currentColor" d="M3 3h2v16h16v2H3zm5 9h3v6H8zm5-5h3v11h-3zm5 3h3v8h-3z"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v2H5a2 2 0 0 0-2 2v2a9 9 0 0 0 18 0v-2a2 2 0 0 0-2-2h-2V7a5 5 0 0 0-5-5zm0 2a3 3 0 0 1 3 3v2H9V7a3 3 0 0 1 3-3z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<!-- PRELOADER -->
+<div id="preloader" aria-hidden="true"><img src="/assets/logo.png" alt=""></div>
+
+<!-- NAV -->
+<header id="nav">
+  <a href="#home" class="brand" aria-label="Heist home"><span class="brandmark"><img src="/assets/logo.png" alt=""><b>Heist</b></span></a>
+  <nav id="links">
+    <a href="#home">Home</a>
+    <a href="#games">Our Games</a>
+    <a href="#about">About</a>
+    <a href="#careers">Careers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <canvas id="scene"></canvas>
+    <video id="heroVideo" muted playsinline preload="none" hidden></video>
+  </div>
+  <div class="hero-in">
+    <div class="hero-wm"><img src="/assets/logo.png" alt="Heist logo"><h1>Heist</h1></div>
+    <p class="hero-tag">We create, launch and grow original games.</p>
+    <div class="hero-cta">
+      <a href="#games" class="btn btn-blue">Explore our games</a>
+      <a href="#contact" class="btn btn-white"><svg class="ico"><use href="#i-mail"/></svg>Talk to us</a>
+    </div>
+    <div class="hero-stats" id="heroStats" hidden>
+      <div><b id="stPlayers">0</b><span><svg class="ico"><use href="#i-users"/></svg>Players playing our games</span></div>
+      <div><b id="stVisits">0</b><span><svg class="ico"><use href="#i-play"/></svg>Total play sessions</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- GAMES (scroll-driven showcase) -->
+<section id="games" class="gs">
+  <div class="gs-track" id="gsTrack">
+    <div class="gs-stick">
+      <div class="gs-bgs" id="gsBgs"></div>
+      <div class="gs-head"><h2>Our Games</h2><i class="bar-g in"></i></div>
+      <div class="gs-stage" id="gsStage"></div>
+      <div class="gs-foot"><span id="gsCount">01 / 03</span><div class="gs-dots" id="gsDots"></div><span class="gs-hint">Keep scrolling</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="blk">
+  <div class="sec-title" data-r><h2>About Us</h2><i class="bar-g"></i></div>
+  <div class="about-card" data-r>
+    <div>
+      <p>Heist is a game studio focused on polished, original experiences and on growing them into real communities. Design, scripting, art, UI, marketing and live-ops all happen under one roof, so we ship fast and keep improving.</p>
+      <a href="#careers" class="btn btn-blue sm">Join our team</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section id="what" class="blk">
+  <div class="sec-title" data-r><h2>What We Do</h2><i class="bar-g"></i><p>From first prototype to a live game with a community behind it.</p></div>
+  <div class="tiles">
+    <div class="tile t-green" data-r><span class="ti"><svg class="ico"><use href="#i-bolt"/></svg></span><div><h3>Create</h3><p>Tight gameplay loops, sharp visuals and a clear identity from the very first prototype.</p></div></div>
+    <div class="tile t-blue" data-r><span class="ti"><svg class="ico"><use href="#i-rocket"/></svg></span><div><h3>Launch</h3><p>Playtested, polished and shipped with the marketing and community ready on day one.</p></div></div>
+    <div class="tile t-purple" data-r><span class="ti"><svg class="ico"><use href="#i-chart"/></svg></span><div><h3>Grow</h3><p>Data-driven live-ops: regular updates, events and fixes that listen to players.</p></div></div>
+    <div class="tile t-orange" data-r><span class="ti"><svg class="ico"><use href="#i-hand"/></svg></span><div><h3>Partner</h3><p>Got a game that needs a push? We team up with developers on growth, ops and monetization.</p></div></div>
+  </div>
+</section>
+
+<!-- CAREERS -->
+<section id="careers" class="blk">
+  <div class="sec-title" data-r><h2>Join the Crew</h2><i class="bar-g"></i><p>Remote-first and project based. Your work ships to real players.</p></div>
+  <div class="roles" id="roleList"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="blk">
+  <div class="cta-card" data-r>
+    <span class="cta-emoji" aria-hidden="true">🤝</span>
+    <h2>Let's get started</h2>
+    <p>Send us a message with your game link and metrics</p>
+    <form id="contactForm" novalidate>
+      <input name="name" placeholder="Your name..." aria-label="Your name" required maxlength="80" autocomplete="name">
+      <input name="email" type="email" placeholder="Email address..." aria-label="Email address" required maxlength="120" autocomplete="email">
+      <textarea name="message" rows="4" placeholder="Your message..." aria-label="Your message" required maxlength="1500"></textarea>
+      <input type="text" name="website" tabindex="-1" autocomplete="off" class="hp">
+      <button class="btn btn-white" type="submit">Send message</button>
+      <p id="formMsg" role="status"></p>
+    </form>
+    <div class="contact-links">
+      <a id="lnkDiscord" href="#" target="_blank" rel="noopener">Discord</a>
+      <a id="lnkEmail" href="#">Email</a>
+      <a id="lnkGroup" href="#" target="_blank" rel="noopener">Roblox group</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot">
+    <div>
+      <a href="#home" class="brand"><span class="brandmark"><img src="/assets/logo.png" alt=""><b>Heist</b></span></a>
+    </div>
+    <nav><h4>Services</h4><a href="#what">What We Do</a><a href="#games">Our Games</a></nav>
+    <nav><h4>Company</h4><a href="#about">About Us</a><a href="#careers">Careers</a><a href="#contact">Contact</a></nav>
+    <nav><h4>Community</h4><a id="ftDiscord" href="#" target="_blank" rel="noopener">Discord</a><a id="ftGroup" href="#" target="_blank" rel="noopener">Roblox group</a></nav>
+  </div>
+  <div class="foot-bot"><p>© <span id="yr"></span> Heist. All rights reserved. Not affiliated with Roblox Corporation.</p></div>
+</footer>
+
+<script src="/scene.js?v=11" defer></script>
+<script src="/main.js?v=11" defer></script>
+</body>
+</html>

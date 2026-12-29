@@ -1,0 +1,16 @@
+rojotoolss.lol, www.rojotoolss.lol {
+	encode gzip
+	reverse_proxy localhost:3000
+}
+
+heistgames.org, www.heistgames.org {
+	encode gzip
+	reverse_proxy localhost:3000
+}
+
+# pooretards.org - static board
+pooretards.org, www.pooretards.org {
+    root * "C:/Users/Administrator/Desktop/dream-team-site"
+    file_server
+    encode gzip
+}

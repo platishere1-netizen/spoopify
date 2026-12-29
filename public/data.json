@@ -1,0 +1,39 @@
+{
+  "hero": { "players": 0, "visits": 0 },
+  "games": [
+    {
+      "title": "Raise A Catboy",
+      "placeId": "129852792970565",
+      "universeId": "",
+      "tag": "Simulator",
+      "desc": "Steal eggs from the Catboys, escape to your café and hatch them to collect rarer and rarer Catboys.",
+      "image": ""
+    },
+    {
+      "title": "Host A Rideout",
+      "placeId": "117114906201558",
+      "universeId": "",
+      "tag": "Motorbikes",
+      "desc": "Host huge group rideouts, pull wheelies, upgrade your bike and outrun the police.",
+      "image": ""
+    },
+    {
+      "title": "Interrogation",
+      "placeId": "129479652720061",
+      "universeId": "",
+      "tag": "Detective",
+      "desc": "Question a lying suspect with live AI answers, expose contradictions with the evidence and get the confession.",
+      "image": ""
+    }
+  ],
+  "roles": [
+    { "title": "Roblox Scripter (Luau)", "type": "Remote · Contract", "desc": "Build gameplay systems, data stores and live-ops features." },
+    { "title": "3D Builder / Modeler", "type": "Remote · Contract", "desc": "Craft maps, props and environments with a strong visual identity." },
+    { "title": "UI / UX Designer", "type": "Remote · Contract", "desc": "Design clean, readable interfaces that convert and retain." }
+  ],
+  "links": {
+    "discord": "https://discord.gg/your-invite",
+    "email": "contact@rojotoolss.lol",
+    "group": "https://www.roblox.com/communities/"
+  }
+}
